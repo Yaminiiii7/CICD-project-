@@ -1,0 +1,1 @@
+sudo kubeadm join 10.0.1.72:6443 --token 9xdnzd.fqp9j82mcjglx7eg --discovery-token-ca-cert-hash sha256:32c2fcf6859f996a3fc8103a838ef9cea4454d47116189c0ea16a76cb3078427 --v=5
